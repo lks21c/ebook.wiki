@@ -1,3 +1,12 @@
+* 주요 프로퍼티
+
+  ```xml
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<maven.compiler.source>1.6</maven.compiler.source>
+		<maven.compiler.target>1.6</maven.compiler.target>		
+	</properties>
+  ```
 * Plugins
   * maven-assembly-plugin
 
