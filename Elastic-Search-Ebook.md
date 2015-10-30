@@ -4,7 +4,7 @@
 * 실행방법
 
   ```bash
-  bin/logstash -f logstash-simple.conf
+  bin/logstash -f /extended/es/sample/logstash-simple.conf
   ```
 * Plugin
   * Grok
