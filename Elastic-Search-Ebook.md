@@ -4,19 +4,26 @@
 * 설정파일 예제
 
       ```bash
-        input {
-          file {
-            path => "/tmp/muid/*"
-          }
+input {
+        file {
+                path => "/tmp/muid/*"
         }
-        filter {
-          grok {
-            match => { "message" => "%{YEAR}-%{MONTHNUM}-%{MONTHDAY}\s%{HOUR}:?%{MINUTE}(?::?%{SECOND})\s+%{LOGLEVEL:level}\s\W%{JAVACLASS:class}\W\s\w+,MEMBER_ID=%{USERNAME:id},CHANNEL=%{WORD:pocId},IP=%{IP:ip},EXPIRE_USER=%{WORD:expireUser},RESULT_CODE=%{NUMBER:resultCode},ERROR_CODE=%{WORD:errorCode}\W+,ERROR_MESG=%{DATA:errorMsg},MEMBER_KEY=%{WORD:memberKey}" }
-          }
+}
+filter {
+        grok {
+                match => {
+                        "message" => "%{YEAR}-%{MONTHNUM}-%{MONTHDAY}\s%{HOUR}:?%{MINUTE}(?::?%{SECOND})\s+%{LOGLEVEL:level}\s\W%{JAVACLASS:class}\W\s\w+,MEMBER_ID=%{USERNAME:id},CHANNEL=%{WORD:pocId},IP=%{IP:ip},EXPIRE_USER=%{WORD:expireUser},RESULT_CODE=%{NUMBER:resultCode},ERROR_CODE=%{WORD:errorCode}\W+,ERROR_MESG=%{DATA:errorMsg},MEMBER_KEY=%{WORD:memberKey}"
+                }
         }
-        output {
-          elasticsearch { host => "localhost:9200" }
+}
+output {
+        elasticsearch {
+                hosts => "127.0.0.1:9200"
         }
+        stdout {
+                codec => rubydebug 
+        }
+}
       ```
 * 실행방법
 
