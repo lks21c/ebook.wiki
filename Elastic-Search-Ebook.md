@@ -1,6 +1,11 @@
 # Logstash
 * Official Manual
   * https://www.elastic.co/guide/en/logstash/current/introduction.html
+* 실행방법
+
+  ```bash
+  bin/logstash -f logstash-simple.conf
+  ```
 * Plugin
   * Grok
     * [Grok 로그패턴 생성기](http://grokdebug.herokuapp.com/)
