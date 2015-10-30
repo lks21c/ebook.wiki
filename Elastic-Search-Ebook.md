@@ -44,6 +44,7 @@ npm install
 grunt server
 open http://localhost:9100/
 ```
+[Grunt 설치법 참고](https://github.com/lks21c/ebook/wiki/Npm-Ebook)
 # Elastic Search
   * [ES 데몬 실행방법](ES-데몬-실행방법)
   * [Sense 로컬실행](http://localhost:9200/_plugin/marvel/sense/index.html)
