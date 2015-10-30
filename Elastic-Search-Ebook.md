@@ -35,3 +35,4 @@
 
 # Elastic Search
   * [ES 데몬 실행방법](ES-데몬-실행방법)
+  * [Sense 로컬실행](http://localhost:9200/_plugin/marvel/sense/index.html)
