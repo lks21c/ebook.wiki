@@ -3,11 +3,11 @@
   * https://www.elastic.co/guide/en/logstash/current/introduction.html
 * 설정파일 예제
 
-```bash
+  ```bash
 input {
-  file {
-    path => "/tmp/muid/*"
-  }
+    file {
+        path => "/tmp/muid/*"
+    }
 }
 filter {
   grok {
@@ -17,7 +17,7 @@ filter {
 output {
   elasticsearch { host => localhost }
 }
-```
+  ```
 * 실행방법
 
   ```bash
