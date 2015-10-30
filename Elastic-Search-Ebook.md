@@ -15,7 +15,7 @@
           }
         }
         output {
-          elasticsearch { host => localhost }
+          elasticsearch { host => "localhost:9200" }
         }
       ```
 * 실행방법
