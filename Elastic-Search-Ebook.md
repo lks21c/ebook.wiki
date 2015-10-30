@@ -33,6 +33,17 @@
 
 # Kibana
 
+# Head
+* 설치방법
+
+```bash
+enable cors by add http.cors.enabled: true in elasticsearch configuration
+git clone git://github.com/mobz/elasticsearch-head.git
+cd elasticsearch-head
+npm install
+grunt server
+open http://localhost:9100/
+```
 # Elastic Search
   * [ES 데몬 실행방법](ES-데몬-실행방법)
   * [Sense 로컬실행](http://localhost:9200/_plugin/marvel/sense/index.html)
