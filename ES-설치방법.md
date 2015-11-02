@@ -1,5 +1,6 @@
 # 설치버전
 * 2.0기준 설치방법임
+* 1.x 버전은 [여기](http://socurites.com:8088/melon-helloes-0.0.1-SNAPSHOT/developer/install) 잘나와 있음
 
 # 설치 스크립트
 ```bash
