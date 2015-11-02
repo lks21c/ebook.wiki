@@ -57,8 +57,8 @@ input {
 * [Oniguruma 정규표현식](https://github.com/kkos/oniguruma/blob/master/doc/RE)
 * [Grok 패턴](https://github.com/logstash-plugins/logstash-patterns-core/tree/master/patterns)
 * Custom Pattern 등록하기
-  1. patterns 디렉토리 생성
-  2. 아래의 형태로 패턴 지정
+ 1. patterns 디렉토리 생성
+ 2. 아래의 형태로 패턴 지정
 ```javascript
 filter {
   grok {
@@ -80,7 +80,7 @@ filter {
 
 ## Date Plugin
  * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함
-### 샘플코드
+ * 샘플코드
 ```javascript
 filter {
   date {
