@@ -35,7 +35,7 @@
   ```bash
   bin/logstash -f /extended/es/sample/logstash-simple.conf
   ```
-* Plugin
+* Input Plugin
   * File Input Plugin
     * 재귀 디렉토리 지원
     * 로그파일 인코딩 EUC-KR 지원
@@ -50,6 +50,7 @@
         }
       }
       ```
+* Filter Plugin
   * Grok
     * [Grok 로그패턴 생성기](http://grokdebug.herokuapp.com/)
     * [Oniguruma 정규표현식](https://github.com/kkos/oniguruma/blob/master/doc/RE)
@@ -86,6 +87,19 @@
           match => [ "date", "YYYY-MM-dd HH:mm:ss,SSS" ]
         }
       }
+      ```
+* Output Plugin
+  * Elastic Search Plugin
+
+      ```
+  output {
+        elasticsearch {
+                hosts => "127.0.0.1:9200"
+                index => "muid-%{+YYYY.MM.dd}"
+                workers => 4
+        }
+        stdout { codec => rubydebug }
+  }
       ```
 * Reference
   * http://www.slideshare.net/renzotoma39/scaling-an-elk-stack-at-bolcom-39412550
