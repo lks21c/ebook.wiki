@@ -57,7 +57,8 @@
     * [Grok 패턴](https://github.com/logstash-plugins/logstash-patterns-core/tree/master/patterns)
     * Custom Pattern 등록하기
       1. patterns 디렉토리 생성
-      2. 아래의 형태로 패턴 지정  <br />
+      2. 아래의 형태로 패턴 지정
+<br />
         ```javascript
         filter {
           grok {
