@@ -38,6 +38,7 @@
   * File Input Plugin
     * 재귀 디렉토리 지원
     * 로그파일 인코딩 EUC-KR 지원
+
       ```javascript
       input {
         file {
@@ -54,6 +55,7 @@
     * Custom Pattern 등록하기
       1. patterns 디렉토리 생성
       2. 아래의 형태로 패턴 지정
+
         ```javascript
         filter {
           grok {
@@ -63,6 +65,7 @@
         }
         ```
       3. 아래의 형태로 패턴사용
+
         ```javascript
         filter {
             grok {
@@ -74,6 +77,7 @@
         ```
  * Date Plugin
    * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함
+
       ```javascript
       filter {
         date {
