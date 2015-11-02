@@ -7,6 +7,9 @@
 input {
   file {
     path => "/tmp/muid/*"
+    codec => plain {
+                        charset => "EUC-KR"
+    }
   }
 }
 filter {
@@ -33,6 +36,18 @@ stdout { codec => rubydebug }
   bin/logstash -f /extended/es/sample/logstash-simple.conf
   ```
 * Plugin
+  * File Input Plugin
+
+  ```
+input {
+  file {
+    path => "/tmp/muid/*"
+    codec => plain {
+                        charset => "EUC-KR"
+    }
+  }
+}
+  ```
   * Grok
     * [Grok 로그패턴 생성기](http://grokdebug.herokuapp.com/)
     * [Oniguruma 정규표현식](https://github.com/kkos/oniguruma/blob/master/doc/RE)
