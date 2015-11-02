@@ -15,6 +15,9 @@ filter {
 	"message" => "%{MUID_DATE:date}\s+%{LOGLEVEL:level}\s\W%{JAVACLASS:class}\W\s\w+,MEMBER_ID=%{USERNAME:id},CHANNEL=%{WORD:pocId},IP=%{IP:ip},EXPIRE_USER=%{WORD:expireUser},RESULT_CODE=%{NUMBER:resultCode},ERROR_CODE=%{WORD:errorCode}\W+,ERROR_MESG=%{DATA:errorMsg},MEMBER_KEY=%{WORD:memberKey}"
 }
 }
+  date {
+    match => [ "date", "YYYY-MM-dd HH:mm:ss,SSS" ]
+  }
 if "_grokparsefailure" in [tags] { drop {} }
 }
 output {
@@ -61,13 +64,13 @@ filter {
  
  * Date Plugin
 
-    ```
+        ```
 filter {
   date {
     match => [ "date", "YYYY-MM-dd HH:mm:ss,SSS" ]
   }
 }
-    ```
+        ```
  
 * Reference
   * http://www.slideshare.net/renzotoma39/scaling-an-elk-stack-at-bolcom-39412550
