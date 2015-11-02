@@ -63,6 +63,7 @@ filter {
         ```
  
  * Date Plugin
+   * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함
 
         ```
 filter {
