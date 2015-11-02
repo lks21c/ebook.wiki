@@ -66,9 +66,7 @@ filter {
 * Official Manual
   * https://www.elastic.co/guide/en/kibana/current/index.html
 
-# Head
-* [HEAD 로컬실행](http://localhost:9200/_plugin/head/)
-
 # Elastic Search
   * [ES 데몬 실행방법](ES-데몬-실행방법)
   * [Sense 로컬실행](http://localhost:9200/_plugin/marvel/sense/index.html)
+  * [HEAD 로컬실행](http://localhost:9200/_plugin/head/)
