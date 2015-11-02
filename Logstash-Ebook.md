@@ -90,6 +90,7 @@
       ```
 * Output Plugin
   * Elastic Search Plugin
+    * https://www.elastic.co/guide/en/logstash/current/plugins-outputs-elasticsearch.html
 
       ```
   output {
