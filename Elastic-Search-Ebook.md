@@ -23,10 +23,12 @@
   if "_grokparsefailure" in [tags] { drop {} }
   }
   output {
-  	elasticsearch {
-  		hosts => "127.0.0.1:9200"
-  	}
-  stdout { codec => rubydebug }
+        elasticsearch {
+                hosts => "127.0.0.1:9200"
+                index => "muid-%{+YYYY.MM.dd}"
+                workers => 4
+        }
+        stdout { codec => rubydebug }
   }
   ```
 
