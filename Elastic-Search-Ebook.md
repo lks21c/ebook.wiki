@@ -58,6 +58,17 @@ filter {
 }
 }
         ```
+ 
+ * Date Plugin
+
+```
+filter {
+  date {
+    match => [ "date", "YYYY-MM-dd HH:mm:ss,SSS" ]
+  }
+}
+```
+ 
 * Reference
   * http://www.slideshare.net/renzotoma39/scaling-an-elk-stack-at-bolcom-39412550
   * http://www.slideshare.net/AmazeeAG/2014-0422-loggingwithlogstashbastianwidmercampusbern
