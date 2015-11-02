@@ -36,7 +36,7 @@ bin/logstash -f /extended/es/sample/logstash-simple.conf
 ```
 # Input Plugin
 ## File Input Plugin
-### https://www.elastic.co/guide/en/logstash/current/plugins-inputs-file.html
+https://www.elastic.co/guide/en/logstash/current/plugins-inputs-file.html
 ### 최적화 내용
 * 재귀 디렉토리 지원
 * 로그파일 인코딩 EUC-KR 지원  <br />
@@ -59,34 +59,35 @@ input {
 * Custom Pattern 등록하기
   1. patterns 디렉토리 생성
   2. 아래의 형태로 패턴 지정
-      ```javascript
-      filter {
-        grok {
-          patterns_dir => "./patterns"
-          match => { "message" => "%{SYSLOGBASE} %{POSTFIX_QUEUEID:queue_id}: %{GREEDYDATA:syslog_message}" }
-        }
-      }
-      ```
+```javascript
+filter {
+  grok {
+    patterns_dir => "./patterns"
+    match => { "message" => "%{SYSLOGBASE} %{POSTFIX_QUEUEID:queue_id}: %{GREEDYDATA:syslog_message}" }
+  }
+}
+```
   3. 아래의 형태로 패턴사용
-      ```javascript
-      filter {
-          grok {
-        	match => {
-        	   "date" => "%{MUID_DATE:date}"
-          }
-        }
-      }
-      ```
+```javascript
+filter {
+    grok {
+  	match => {
+  	   "date" => "%{MUID_DATE:date}"
+    }
+  }
+}
+```
 
 ## Date Plugin
- * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함  <br />
-    ```javascript
-    filter {
-      date {
-        match => [ "date", "YYYY-MM-dd HH:mm:ss,SSS" ]
-      }
-    }
-    ```
+ * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함
+### 샘플코드
+```javascript
+filter {
+  date {
+    match => [ "date", "YYYY-MM-dd HH:mm:ss,SSS" ]
+  }
+}
+```
 
 # Output Plugin
 ## Elastic Search Plugin
@@ -94,23 +95,24 @@ input {
 * 최적화 내용
   * index명 변경
   * 워커 쓰레드수 변경
-      ```
-  output {
-        elasticsearch {
-                hosts => "127.0.0.1:9200"
-                index => "muid-%{+YYYY.MM.dd}"
-                workers => 4
-        }
-        stdout { codec => rubydebug }
+### 샘플코드
+```javascript
+output {
+  elasticsearch {
+          hosts => "127.0.0.1:9200"
+          index => "muid-%{+YYYY.MM.dd}"
+          workers => 4
   }
-      ```
+  stdout { codec => rubydebug }
+}
+```
 
 ## Std Plugin
  * 디버깅에 용이함 <br />
-    ```
+    ```javascript
 stdout { codec => rubydebug }
     ```
-    
+
 # Reference
   * http://www.slideshare.net/renzotoma39/scaling-an-elk-stack-at-bolcom-39412550
   * http://www.slideshare.net/AmazeeAG/2014-0422-loggingwithlogstashbastianwidmercampusbern
