@@ -6,7 +6,7 @@
       ```bash
 input {
   file {
-    path => "/tmp/muid/*"
+    path => ["/tmp/muid/*", "/tmp/muid/**/*"]
     codec => plain {
                         charset => "EUC-KR"
     }
@@ -37,17 +37,19 @@ stdout { codec => rubydebug }
   ```
 * Plugin
   * File Input Plugin
+    * 재귀 디렉토리 지원
+    * 로그파일 인코딩 EUC-KR 지원
 
-  ```
+      ```
 input {
   file {
-    path => "/tmp/muid/*"
+    path => ["/tmp/muid/*", "/tmp/muid/**/*"]
     codec => plain {
                         charset => "EUC-KR"
     }
   }
 }
-  ```
+      ```
   * Grok
     * [Grok 로그패턴 생성기](http://grokdebug.herokuapp.com/)
     * [Oniguruma 정규표현식](https://github.com/kkos/oniguruma/blob/master/doc/RE)
