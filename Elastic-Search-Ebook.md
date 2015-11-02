@@ -63,7 +63,8 @@ filter {
   * http://www.slideshare.net/AmazeeAG/2014-0422-loggingwithlogstashbastianwidmercampusbern
 
 # Kibana
-
+* Official Manual
+  * https://www.elastic.co/guide/en/kibana/current/index.html
 # Head
 * [HEAD 로컬실행](http://localhost:9200/_plugin/head/)
 
