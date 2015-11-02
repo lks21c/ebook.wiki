@@ -29,8 +29,7 @@
         }
         stdout { codec => rubydebug }
   }
-  ```
-
+  ```  <br />
 * 실행방법
   ```bash
   bin/logstash -f /extended/es/sample/logstash-simple.conf
@@ -40,8 +39,7 @@
     * https://www.elastic.co/guide/en/logstash/current/plugins-inputs-file.html
     * 최적화 내용
       * 재귀 디렉토리 지원
-      * 로그파일 인코딩 EUC-KR 지원
-
+      * 로그파일 인코딩 EUC-KR 지원  <br />
       ```javascript
       input {
         file {
@@ -59,8 +57,7 @@
     * [Grok 패턴](https://github.com/logstash-plugins/logstash-patterns-core/tree/master/patterns)
     * Custom Pattern 등록하기
       1. patterns 디렉토리 생성
-      2. 아래의 형태로 패턴 지정
-
+      2. 아래의 형태로 패턴 지정  <br />
         ```javascript
         filter {
           grok {
@@ -81,8 +78,7 @@
         }
         ```
  * Date Plugin
-   * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함
-
+   * 하단의 match 패턴은 [JODA TIME](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)을 이용함  <br />
       ```javascript
       filter {
         date {
@@ -96,7 +92,6 @@
     * 최적화 내용
       * index명 변경
       * 워커 쓰레드수 변경
-
       ```
   output {
         elasticsearch {
@@ -108,8 +103,7 @@
   }
       ```
   * Std Plugin
-    * 디버깅에 용이함
-
+    * 디버깅에 용이함 <br />
       ```
 stdout { codec => rubydebug }
       ```
