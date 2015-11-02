@@ -1,5 +1,5 @@
 # Logstash 
- * [Logstash Ebook](Logstash-Ebook]
+ * [Logstash Ebook](Logstash-Ebook)
 # Kibana
 * Official Manual
   * https://www.elastic.co/guide/en/kibana/current/index.html
