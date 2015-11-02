@@ -107,6 +107,12 @@
         stdout { codec => rubydebug }
   }
       ```
+  * Std Plugin
+    * 디버깅에 용이함
+
+      ```
+stdout { codec => rubydebug }
+      ```
 * Reference
   * http://www.slideshare.net/renzotoma39/scaling-an-elk-stack-at-bolcom-39412550
   * http://www.slideshare.net/AmazeeAG/2014-0422-loggingwithlogstashbastianwidmercampusbern
