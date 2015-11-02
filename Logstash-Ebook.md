@@ -36,10 +36,11 @@ bin/logstash -f /extended/es/sample/logstash-simple.conf
 ```
 # Input Plugin
 ## File Input Plugin
-https://www.elastic.co/guide/en/logstash/current/plugins-inputs-file.html
-### 최적화 내용
-* 재귀 디렉토리 지원
-* 로그파일 인코딩 EUC-KR 지원  <br />
+* https://www.elastic.co/guide/en/logstash/current/plugins-inputs-file.html
+* 최적화 내용
+ * 재귀 디렉토리 지원
+ * 로그파일 인코딩 EUC-KR 지원  <br />
+* 샘플코드
 ```javascript
 input {
   file {
@@ -96,7 +97,7 @@ filter {
 * 최적화 내용
   * index명 변경
   * 워커 쓰레드수 변경
-### 샘플코드
+* 샘플코드
 ```javascript
 output {
   elasticsearch {
