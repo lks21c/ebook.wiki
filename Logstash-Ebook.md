@@ -37,8 +37,10 @@
   ```
 * Input Plugin
   * File Input Plugin
-    * 재귀 디렉토리 지원
-    * 로그파일 인코딩 EUC-KR 지원
+    * https://www.elastic.co/guide/en/logstash/current/plugins-inputs-file.html
+    * 최적화 내용
+      * 재귀 디렉토리 지원
+      * 로그파일 인코딩 EUC-KR 지원
 
       ```javascript
       input {
@@ -91,6 +93,9 @@
 * Output Plugin
   * Elastic Search Plugin
     * https://www.elastic.co/guide/en/logstash/current/plugins-outputs-elasticsearch.html
+    * 최적화 내용
+      * index명 변경
+      * 워커 쓰레드수 변경
 
       ```
   output {
