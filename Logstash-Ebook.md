@@ -67,7 +67,8 @@ filter {
   }
 }
 ```
-  3. 아래의 형태로 패턴사용
+
+ 3. 아래의 형태로 패턴사용
 ```javascript
 filter {
     grok {
