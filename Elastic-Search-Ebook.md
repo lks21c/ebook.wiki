@@ -52,6 +52,7 @@
   * Grok
     * [Grok 로그패턴 생성기](http://grokdebug.herokuapp.com/)
     * [Oniguruma 정규표현식](https://github.com/kkos/oniguruma/blob/master/doc/RE)
+    * [Grok 패턴](https://github.com/logstash-plugins/logstash-patterns-core/tree/master/patterns)
     * Custom Pattern 등록하기
       1. patterns 디렉토리 생성
       2. 아래의 형태로 패턴 지정
