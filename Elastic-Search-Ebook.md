@@ -65,6 +65,7 @@ filter {
 # Kibana
 * Official Manual
   * https://www.elastic.co/guide/en/kibana/current/index.html
+* [로컬실행](http://127.0.0.1:5601)
 
 # Elastic Search
   * [ES 데몬 실행방법](ES-데몬-실행방법)
