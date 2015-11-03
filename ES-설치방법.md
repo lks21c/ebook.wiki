@@ -7,7 +7,13 @@
 $ wget https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.0.0/elasticsearch-2.0.0.tar.gz
 $ tar xzvf elasticsearch-2.0.0.tar.gz
 $ bin/plugin install mobz/elasticsearch-head
-# marvel 설치
+```
+
+# Marvel 설치방법
+https://www.elastic.co/downloads/marvel
+```bash
 $ bin/plugin install license
 $ bin/plugin install marvel-agent
+$ bin/kibana plugin --install elasticsearch/marvel/latest #kibana 사용시
 ```
+http://localhost:5601/app/marvel 접속
