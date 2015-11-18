@@ -2,3 +2,8 @@
 ```bash
 find /logdata/domail/ -name  "*log\.`date +%Y%m%d*`" -type f -print | xargs tail -n 0 -f
 ```
+
+# Go 설치
+```bash
+sudo apt-get install golang
+```
