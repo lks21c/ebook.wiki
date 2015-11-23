@@ -21,3 +21,8 @@ sudo chmod 750 /usr/bin/dumpcap
 sudo setcap cap_net_raw,cap_net_admin=eip /usr/bin/dumpcap
 sudo getcap /usr/bin/dumpcap
 ```
+
+# 하위 디렉토리 검색
+```bash
+find . -name "foo*"
+```
