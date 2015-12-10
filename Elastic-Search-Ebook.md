@@ -1,3 +1,11 @@
+# 소스 빌드 방법
+ * JDK 최신버전으로 변경(성공 버전은 JDK 1.8_65)
+ * Gradle 최신버전으로 변경(성공 버전은 2.9)
+ * IntelliJ 기준으로 아래와 같이 커맨드라인에서 빌드 후 import합
+```
+$ gradle idea
+```
+
 # Logstash 
  * [Logstash Ebook](Logstash-Ebook)
 
