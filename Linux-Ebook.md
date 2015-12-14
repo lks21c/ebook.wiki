@@ -26,3 +26,17 @@ sudo getcap /usr/bin/dumpcap
 ```bash
 find . -name "foo*"
 ```
+
+# Shell Script
+ * loop
+```
+#!/bin/sh
+
+a=10
+
+while [ $a -ge 10 ]
+do
+   echo $a
+   a=`expr $a + 1`
+done
+```
