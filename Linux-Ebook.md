@@ -40,3 +40,10 @@ do
    a=`expr $a + 1`
 done
 ```
+
+# Vlc 재설치 방법
+```bash
+$ sudo apt-get purge  vlc vlc-nox vlc-data
+$ sudo apt-get clean
+$ sudo apt-get install vlc
+```
