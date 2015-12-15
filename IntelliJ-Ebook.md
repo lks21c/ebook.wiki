@@ -14,3 +14,4 @@
 # 최적화
  * tab 없애기 -> 인텔리J는 키보드에 최적화 되어 있는 툴
  * 모든 탭 숨기기 -> shift + ctrl + F12
+ * 탭 크기 조절 -> alt + 1 -> shift + ctrl + Left
