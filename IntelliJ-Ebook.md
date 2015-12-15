@@ -10,3 +10,6 @@
 # Plugin 설치
  * presentation Assistant
  * Eclipse Formatter
+
+# 최적화
+ * tab 없애기 -> 인텔리J는 키보드에 최적화 되어 있는 툴
