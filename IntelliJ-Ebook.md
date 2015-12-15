@@ -7,8 +7,6 @@
     ``` 
   * 참고링크 : https://intellij-support.jetbrains.com/hc/en-us/articles/206827407-Changing-IDE-default-directories-used-for-config-plugins-and-caches-storage
 
-* Tip
- * Plugin 설치
-   * presentation Assistant
-   
-   * Eclipse Formatter
+# Plugin 설치
+ * presentation Assistant
+ * Eclipse Formatter
