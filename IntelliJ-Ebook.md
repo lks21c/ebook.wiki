@@ -20,3 +20,7 @@
  * ctrl + shift + v -> 저장된 클립보드 리스트 출력
  * 줄 삭제 -> ctrl + y
  * 줄 복제 -> ctrl + d
+ * language injection -> 따옴표 사이에서 alt + enter 입력 -> 정규표현식 입력 및 테스트 가능
+```java
+String a = "";
+```
