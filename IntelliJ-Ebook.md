@@ -18,3 +18,5 @@
  * 코드 한줄 위아래로 이동 -> shift + ctrl + Up, Down
  * ctrl + x는 커서 지정 없이도 가능
  * ctrl + shift + v -> 저장된 클립보드 리스트 출력
+ * 줄 삭제 -> ctrl + y
+ * 줄 복제 -> ctrl + d
