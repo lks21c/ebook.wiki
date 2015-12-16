@@ -24,3 +24,4 @@
 ```java
 String a = "";
 ```
+ * smart 자동완성 -> ctrl + shift + space
