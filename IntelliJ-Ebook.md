@@ -29,3 +29,4 @@ String a = "";
  * 파라미터 정보 -> ctrl + p
  * 단어 추측 완성 -> alt + /
  * 객체 자동완성중에 notnull 항목을 선택하면 null 체크문의 자동으로 생성됨
+ * ctrl + shift + a -> 액션 찾기
