@@ -15,3 +15,5 @@
  * tab 없애기 -> 인텔리J는 키보드에 최적화 되어 있는 툴
  * 모든 탭 숨기기 -> shift + ctrl + F12
  * 탭 크기 조절 -> alt + 1 -> shift + ctrl + Left
+ * 코드 한줄 위아래로 이동 -> shift + ctrl + Up, Down
+ * ctrl + x는 커서 지정 없이도 가능
