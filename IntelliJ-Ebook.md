@@ -28,3 +28,4 @@ String a = "";
  * statement 자동완성 -> ctrl + shift + enter -> 세미콜론, if문등이 가능
  * 파라미터 정보 -> ctrl + p
  * 단어 추측 완성 -> alt + /
+ * 객체 자동완성중에 notnull 항목을 선택하면 null 체크문의 자동으로 생성됨
