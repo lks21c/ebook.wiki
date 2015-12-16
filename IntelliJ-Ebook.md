@@ -27,3 +27,4 @@ String a = "";
  * smart 자동완성 -> ctrl + shift + space
  * 파라미터 정보 -> ctrl + p
  * 단어 추측 완성 -> alt + /
+ * 세미콜론 자동찍기 -> ctrl + shift + enter
