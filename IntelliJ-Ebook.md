@@ -25,3 +25,4 @@
 String a = "";
 ```
  * smart 자동완성 -> ctrl + shift + space
+ * 파라미터 정보 -> ctrl + p
