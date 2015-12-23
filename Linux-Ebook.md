@@ -47,3 +47,8 @@ $ sudo apt-get purge  vlc vlc-nox vlc-data
 $ sudo apt-get clean
 $ sudo apt-get install vlc
 ```
+
+# json pretty pring
+```bash
+echo '{"foo": "1", "bar": "2"}' | python -m json.tool
+```
