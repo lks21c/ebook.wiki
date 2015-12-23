@@ -48,7 +48,7 @@ $ sudo apt-get clean
 $ sudo apt-get install vlc
 ```
 
-# json pretty pring
+# json pretty print
 ```bash
 echo '{"foo": "1", "bar": "2"}' | python -m json.tool
 ```
