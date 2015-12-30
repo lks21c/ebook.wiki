@@ -2,3 +2,9 @@
 ```bash
 $ git config credential.helper store
 ```
+
+## Github fork repository, upstream 설정
+https://help.github.com/articles/configuring-a-remote-for-a-fork/
+```
+$ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
+```
