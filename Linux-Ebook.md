@@ -61,7 +61,7 @@ $ sudo apt-get update && sudo apt-get install easytag
 
 # 우분투 기본 아파치 httpd 위치
 ```
-html : /var/apache2/
+html : /var/www/
 로그파일 : /var/log/apache2
 설정파일 : /etc/apache2
 ```
