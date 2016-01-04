@@ -52,3 +52,9 @@ $ sudo apt-get install vlc
 ```bash
 echo '{"foo": "1", "bar": "2"}' | python -m json.tool
 ```
+
+# Easy Tag 설치
+```
+$ sudo add-apt-repository ppa:amigadave/ppa
+$ sudo apt-get update && sudo apt-get install easytag
+```
