@@ -59,7 +59,9 @@ $ sudo add-apt-repository ppa:amigadave/ppa
 $ sudo apt-get update && sudo apt-get install easytag
 ```
 
-# 우분투 기본 아파치 httpd 로그위치
+# 우분투 기본 아파치 httpd 위치
 ```
-$ cd /var/log/apache2
+html : /var/apache2/
+로그파일 : /var/log/apache2
+설정파일 : /etc/apache2
 ```
