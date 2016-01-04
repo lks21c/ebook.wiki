@@ -58,3 +58,8 @@ echo '{"foo": "1", "bar": "2"}' | python -m json.tool
 $ sudo add-apt-repository ppa:amigadave/ppa
 $ sudo apt-get update && sudo apt-get install easytag
 ```
+
+# 우분투 기본 아파치 httpd 로그위치
+```
+$ cd /var/log/apache2
+```
