@@ -66,3 +66,8 @@ html : /var/www/
 설정파일 : /etc/apache2
 실행파일 : /etc/init.d/apache2 
 ```
+
+# 아파치 httpd 로그 포맷
+```
+LogFormat "def %h %l %u %t \"%r\" %>s %O \"%{Range}i\" \"%{User-Agent}i\" \"%{Referer}i\" \"%{Content-Range}o\"" combined
+```
