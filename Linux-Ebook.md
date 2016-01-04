@@ -64,4 +64,5 @@ $ sudo apt-get update && sudo apt-get install easytag
 html : /var/www/
 로그파일 : /var/log/apache2
 설정파일 : /etc/apache2
+실행파일 : /etc/init.d/apache2 
 ```
