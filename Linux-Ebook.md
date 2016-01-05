@@ -67,6 +67,11 @@ html : /var/www/
 실행파일 : /etc/init.d/apache2 
 ```
 
+# 아파치 버전정보
+```
+apache2 -v
+```
+
 # 아파치 httpd 로그 포맷
 ```
 LogFormat "def %h %l %u %t \"%r\" %>s %O \"%{Range}i\" \"%{User-Agent}i\" \"%{Referer}i\" \"%{Content-Range}o\"" combined
