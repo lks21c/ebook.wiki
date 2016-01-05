@@ -15,3 +15,8 @@ https://help.github.com/articles/syncing-a-fork/
 $ git fetch upstream
 $ git merge upstream/master
 ```
+
+## Github, create remote branch
+```
+$ git push origin branch_name
+```
