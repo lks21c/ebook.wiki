@@ -4,6 +4,6 @@ sudo apt-get install apache2
 ```
 
 # 우분투 aspx 사용을 위한 설치
-```
+```bash
 sudo apt-get install apache2-dev
 ```
