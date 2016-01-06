@@ -65,6 +65,7 @@ html : /var/www/
 로그파일 : /var/log/apache2
 설정파일 : /etc/apache2
 실행파일 : /etc/init.d/apache2 
+재시작 : sudo service apache2 restart
 ```
 
 # 아파치 버전정보
