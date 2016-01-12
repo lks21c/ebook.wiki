@@ -113,3 +113,10 @@ definitions:
       fields:
         type: string
 ```
+
+# Sample Server using Spring Boot
+로컬에서 띄운다면 아래와 같이 접근 가능
+```
+swagger-editor : http://localhost:7979/index.html
+swagger-ui : http://localhost:7979/swagger-ui/index.html
+```
