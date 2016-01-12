@@ -77,3 +77,9 @@ apache2 -v
 ```
 LogFormat "def %h %l %u %t \"%r\" %>s %O \"%{Range}i\" \"%{User-Agent}i\" \"%{Referer}i\" \"%{Content-Range}o\"" combined
 ```
+
+# cpu, ram 정보 트레이에
+```
+$  sudo add-apt-repository ppa:fossfreedom/indicator-sysmonitor
+$ sudo apt-get update && sudo apt-get install indicator-sysmonitor
+```
