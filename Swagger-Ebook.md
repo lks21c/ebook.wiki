@@ -12,7 +12,7 @@ swagger editor -> swagger ui
 * https://github.com/swagger-api/swagger-editor/blob/master/docs/cors.md
 
 # Sample Swagger YAML
-```
+```yaml
 swagger: '2.0'
 info:
   title: Test API
