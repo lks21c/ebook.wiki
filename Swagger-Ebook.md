@@ -120,3 +120,6 @@ definitions:
 swagger-editor : http://localhost:7979/index.html
 swagger-ui : http://localhost:7979/swagger-ui/index.html
 ```
+
+# 단점
+swagger-editor, swagger-ui에서 Ajax 방식으로 Rest API를 호출하여 헤더값 변경이 불가능함
