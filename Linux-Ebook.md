@@ -83,3 +83,9 @@ LogFormat "def %h %l %u %t \"%r\" %>s %O \"%{Range}i\" \"%{User-Agent}i\" \"%{Re
 $  sudo add-apt-repository ppa:fossfreedom/indicator-sysmonitor
 $ sudo apt-get update && sudo apt-get install indicator-sysmonitor
 ```
+
+# 포트 강제로 닫기
+```
+$ netstat -np
+$ kill pid
+```
