@@ -57,6 +57,7 @@ and a.log_mm = d.log_mm
 and a.agent_id = d.agent_id
 order by a.elapsed_sum desc
 ```
+
 # 병목구간(프로토콜) 확인
 ```sql
 select b.name, (a.elapsed_sum / a.cnt) as average, a.* from S_APPL a, APPLS b
