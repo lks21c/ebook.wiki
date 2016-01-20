@@ -57,11 +57,7 @@ and a.log_mm = d.log_mm
 and a.agent_id = d.agent_id
 order by a.elapsed_sum desc
 ```
-
-
-# Derby 접속방법
-
-# 병목구간(프로토콜) 확인
+# 병목구간(프로토콜) 확인
 ```sql
 select b.name, (a.elapsed_sum / a.cnt) as average, a.* from S_APPL a, APPLS b
 where a.APPL_HASH = b.hash
@@ -77,4 +73,17 @@ where a.sql_hash = b.hash
 and a.LOG_DT = '20150810'
 and (a.elapsed_sum / a.cnt) > 50
 order by a.cnt desc
+```
+
+# Derby 접속방법
+```java
+@Bean
+public DataSource dataSourceDerby() {
+	BasicDataSource dataSource = new BasicDataSource();
+	dataSource.setDriverClassName("org.apache.derby.jdbc.ClientDriver");
+	dataSource.setUrl("jdbc:derby://IP/jennifer"); // 기본설정은 jeniffer
+	dataSource.setUsername("id");
+	dataSource.setPassword("pw");
+	return dataSource;
+}
 ```
