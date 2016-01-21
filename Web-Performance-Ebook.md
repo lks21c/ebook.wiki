@@ -12,3 +12,6 @@
 
 # 상용환경 성능측정 방법
 제니퍼 + 그라파나
+
+# JMH 사용법
+http://www.oracle.com/technetwork/articles/java/architect-benchmarking-2266277.html
