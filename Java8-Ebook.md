@@ -37,3 +37,20 @@ c.e.n.b.ArticleOpsBenchmark.groupByAuthor_loop_benchmark                     avg
 c.e.n.b.ArticleOpsBenchmark.groupByAuthor_stream_benchmark                   avgt       10   29.812 ± 0.508  us/op
 c.e.n.b.ArticleOpsBenchmark.groupByAuthor_stream_parallel_benchmark          avgt       10   41.260 ± 2.069  us/op
 ```
+
+100개
+```
+Benchmark                                                                    Mode  Samples   Score   Error  Units
+c.e.n.b.ArticleOpsBenchmark.getAllJavaArticles_loop_benchmark                avgt       10   1.059 ± 0.007  us/op
+c.e.n.b.ArticleOpsBenchmark.getAllJavaArticles_stream_benchmark              avgt       10   0.875 ± 0.005  us/op
+c.e.n.b.ArticleOpsBenchmark.getAllJavaArticles_stream_parallel_benchmark     avgt       10  29.325 ± 0.544  us/op
+c.e.n.b.ArticleOpsBenchmark.getDistinctTags_loop_benchmark                   avgt       10   4.705 ± 0.055  us/op
+c.e.n.b.ArticleOpsBenchmark.getDistinctTags_stream_benchmark                 avgt       10   7.588 ± 0.185  us/op
+c.e.n.b.ArticleOpsBenchmark.getDistinctTags_stream_parallel_benchmark        avgt       10  22.180 ± 0.739  us/op
+c.e.n.b.ArticleOpsBenchmark.getFirstJavaArticle_loop_benchmark               avgt       10   1.159 ± 0.011  us/op
+c.e.n.b.ArticleOpsBenchmark.getFirstJavaArticle_stream_benchmark             avgt       10   1.659 ± 0.024  us/op
+c.e.n.b.ArticleOpsBenchmark.getFirstJavaArticle_stream_parallel_benchmark    avgt       10  28.992 ± 0.911  us/op
+c.e.n.b.ArticleOpsBenchmark.groupByAuthor_loop_benchmark                     avgt       10   2.734 ± 0.044  us/op
+c.e.n.b.ArticleOpsBenchmark.groupByAuthor_stream_benchmark                   avgt       10   2.645 ± 0.057  us/op
+c.e.n.b.ArticleOpsBenchmark.groupByAuthor_stream_parallel_benchmark          avgt       10  37.355 ± 5.392  us/op
+```
