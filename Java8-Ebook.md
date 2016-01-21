@@ -7,6 +7,7 @@
 
 Hardware
 CPU : Intel(R) Xeon(R) CPU E5-2609 v2 @ 2.50GHz
+
 RAM : 64GB
 
 10만개 Article시
