@@ -4,6 +4,11 @@
 
 # Stream API 성능측정
 [benchmark] (https://github.com/lks21c/no-more-loops-benchmark) 소스 기준으로 측정
+
+Hardware
+CPU : Intel(R) Xeon(R) CPU E5-2609 v2 @ 2.50GHz
+RAM : 64GB
+
 10만개 Article시
 ```
 Benchmark                                                                    Mode  Samples      Score      Error  Units
