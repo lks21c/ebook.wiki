@@ -1,9 +1,9 @@
 # Stream API Performance
 * http://endoflineblog.com/benchmarking-java8-streams
-* [benchmark] (https://github.com/skinny85/no-more-loops-benchmark)
+* [benchmark] (https://github.com/lks21c/no-more-loops-benchmark)
 
 # Stream API 성능측정
-[benchmark] (https://github.com/skinny85/no-more-loops-benchmark) 소스 기준으로 측정
+[benchmark] (https://github.com/lks21c/no-more-loops-benchmark) 소스 기준으로 측정
 10만개 Article시
 ```
 Benchmark                                                                    Mode  Samples      Score      Error  Units
