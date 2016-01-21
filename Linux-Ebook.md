@@ -89,3 +89,18 @@ $ sudo apt-get update && sudo apt-get install indicator-sysmonitor
 $ netstat -np
 $ kill pid
 ```
+
+# CPU 정보
+```
+CPU 정보 확인
+$ cat /proc/cpuinfo
+ 
+CPU 코어 전체 개수 확인
+$ grep -c processor /proc/cpuinfo
+ 
+물리 CPU 수 확인
+$ grep "physical id" /proc/cpuinfo | sort -u | wc -l
+ 
+CPU당 물리 코어 수 확인
+$ grep "cpu cores" /proc/cpuinfo | tail -1
+```
