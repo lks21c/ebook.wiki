@@ -4,3 +4,9 @@
 
 # Apache Url Filtering
 * http://www.commandlinefu.com/commands/view/12673/filter-ips-in-apache-access-logs-based-on-use
+
+# Reference
+* http://searchsecurity.techtarget.com/tip/How-to-spot-attacks-through-Apache-Web-server-log-analysis
+* https://blog.cloudera.com/blog/2010/08/hadoop-for-fraud-detection-and-prevention/
+* https://www.sans.org/reading-room/whitepapers/logging/detecting-attacks-web-applications-log-files-2074
+* http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban
