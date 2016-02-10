@@ -2,6 +2,9 @@
  * JDK 최신버전으로 변경(성공 버전은 JDK 1.8_65)
  * Gradle 최신버전으로 변경(성공 버전은 2.9)
  * IntelliJ 기준으로 아래와 같이 커맨드라인에서 빌드 후 import함
+ * gradle.properties에 JAVA_HOME설정
+   (org.gradle.java.home=/usr/java/jdk1.8.0_65)
+ * JAVA_HOME 설정하기
 ```
 $ gradle idea
 ```
