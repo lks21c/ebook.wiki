@@ -60,3 +60,6 @@
 
 # Java Ebook
 [바로가기](Java-Ebook)
+
+# Cloud Playlist
+[바로가기](Cloud-Playlist)
