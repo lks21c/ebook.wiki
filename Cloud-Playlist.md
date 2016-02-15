@@ -6,3 +6,6 @@
 ### Reference
 * https://neil.fraser.name/writing/sync/
 * https://www.reddit.com/r/compsci/comments/10vd5c/differential_synchronization_the_algorithm_behind/
+
+### 개념
+* Operational transformation
